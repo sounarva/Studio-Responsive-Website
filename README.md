@@ -30,22 +30,3 @@ The goal of this project was to design a **modern, clean, and mobile-friendly** 
 |--------------|------|
 | **Mobile** | Adjusts layout for smaller screens using flexbox & grid |
 | **Desktop** | Full-width layout with enhanced visual structure |
-
----
-
-## 🗂️ Folder Structure
-
-```bash
-📁 project-folder
-├── 📄 index.html
-├── 📂 scss
-│   ├── _variables.scss
-│   ├── _mixins.scss
-│   ├── _header.scss
-│   ├── _footer.scss
-│   └── style.scss
-├── 📂 css
-│   └── style.css          # Compiled from SCSS
-└── 📂 assets
-    ├── images/
-    └── icons/
